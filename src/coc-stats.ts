@@ -1,11 +1,11 @@
 // ==UserScript==
 // @name         COC骰点成功率统计
-// @author       Your Name
+// @author       初无
 // @version      1.0.0
 // @description  统计COC骰点成功率,支持按log统计
-// @timestamp    1733227200
+// @timestamp    1764739869
 // @license      Apache-2
-// @homepageURL  https://github.com/sealdice/javascript
+// @homepageURL  https://github.com/arcat0v0/sealdice-mod
 // ==/UserScript==
 
 interface CocRollStats {
@@ -29,7 +29,7 @@ interface GroupStats {
 // 创建或获取扩展
 let ext = seal.ext.find('coc-stats');
 if (!ext) {
-  ext = seal.ext.new('coc-stats', 'Your Name', '1.0.0');
+  ext = seal.ext.new('coc-stats', '初无', '1.0.0');
   seal.ext.register(ext);
 }
 

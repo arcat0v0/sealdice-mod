@@ -2,6 +2,9 @@
 
 这是一个为 SealDice 开发的插件，用于统计 Call of Cthulhu (COC) 骰点的成功率。
 
+**作者**：初无
+**项目地址**：https://github.com/arcat0v0/sealdice-mod
+
 ## 功能特性
 
 - 自动记录 COC 骰点结果（仅在开启 log 时记录）
@@ -142,9 +145,11 @@ XXX D100=50/60 困难成功
 
 ## 开发信息
 
+- 作者: 初无
 - 语言: TypeScript
 - 目标平台: SealDice
 - API 版本: 基于 SealDice JavaScript API
+- 项目地址: https://github.com/arcat0v0/sealdice-mod
 
 ## 构建方法
 
